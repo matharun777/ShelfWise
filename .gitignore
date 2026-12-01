@@ -1,0 +1,6 @@
+out/
+data/*.csv
+*.class
+sources.txt
+.idea/
+.vscode/
